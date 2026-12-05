@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WEB STUDIO — веб-студия полного цикла. Создаём сайты, лендинги и интернет-магазины для вашего бизнеса.">
+    <title>WEB STUDIO — веб-студия полного цикла</title>
+
+    <!-- Иконка сайта (инлайн-SVG, без лишних запросов) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%234778ff'/><text x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='Arial'>W</text></svg>">
+
+    <!-- Open Graph / соцсети -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="WEB STUDIO — веб-студия полного цикла">
+    <meta property="og:description" content="Создаём сайты, лендинги и интернет-магазины для вашего бизнеса.">
+    <meta property="og:image" content="og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Шрифты: Manrope для заголовков, Inter для текста -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Помечаем, что JS включён (для корректной работы анимаций появления) -->
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+    <!-- Ссылка для перехода к содержимому (доступность с клавиатуры) -->
+    <a class="skip-link" href="#top">Перейти к содержимому</a>
+
+    <!-- ===== Шапка с навигацией ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="logo">WEB<span>STUDIO</span></a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="#services">Услуги</a></li>
+                    <li><a class="nav-link" href="#portfolio">Портфолио</a></li>
+                    <li><a class="nav-link" href="#advantages">Процесс</a></li>
+                    <li><a class="nav-link" href="#testimonials">Отзывы</a></li>
+                    <li><a class="nav-link" href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contacts" class="btn btn-outline header-cta">Обсудить проект</a>
+
+            <button class="nav-toggle" type="button"
+                    aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ===== Первый экран (hero) ===== -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <p class="hero-badge">Веб-студия полного цикла</p>
+                    <h1 id="hero-title" class="hero-title">
+                        Создаём сайты, которые <span class="accent">приносят клиентов</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Проектируем, дизайним и разрабатываем современные сайты для бизнеса.
+                        От идеи до запуска — под ключ и в срок.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contacts" class="btn btn-primary">Обсудить проект</a>
+                        <a href="#portfolio" class="btn btn-ghost">Смотреть работы</a>
+                    </div>
+
+                    <ul class="hero-stats">
+                        <li class="hero-stat">
+                            <strong class="stat-value">120+</strong>
+                            <span class="stat-label">проектов</span>
+                        </li>
+                        <li class="hero-stat">
+                            <strong class="stat-value">8 лет</strong>
+                            <span class="stat-label">на рынке</span>
+                        </li>
+                        <li class="hero-stat">
+                            <strong class="stat-value">98%</strong>
+                            <span class="stat-label">довольных клиентов</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Декоративный визуальный объект (мокап окна браузера) -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="visual-window">
+                        <div class="visual-bar">
+                            <span class="visual-dot"></span>
+                            <span class="visual-dot"></span>
+                            <span class="visual-dot"></span>
+                            <span class="visual-url">webstudio.ru</span>
+                        </div>
+                        <div class="visual-body">
+                            <div class="visual-line visual-line--lg"></div>
+                            <div class="visual-line visual-line--md"></div>
+                            <div class="visual-line visual-line--sm"></div>
+                            <div class="visual-cards">
+                                <span class="visual-card"></span>
+                                <span class="visual-card"></span>
+                                <span class="visual-card"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="visual-float visual-float--1">
+                        <strong>+128%</strong> к конверсии
+                    </div>
+                    <div class="visual-float visual-float--2">
+                        <strong>4.9</strong> ★ рейтинг
+                    </div>
+                </div>
+            </div>
+
+            <!-- Строка доверия (нейтральные демонстрационные обозначения) -->
+            <div class="container hero-trust">
+                <p class="trust-label">Нам доверяют</p>
+                <ul class="trust-list">
+                    <li class="trust-item">Nordline</li>
+                    <li class="trust-item">Vertex</li>
+                    <li class="trust-item">Lumen</li>
+                    <li class="trust-item">Orbit</li>
+                    <li class="trust-item">Aster</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== Услуги ===== -->
+        <section class="section services" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-kicker">Услуги</p>
+                    <h2 id="services-title" class="section-title">Что мы делаем</h2>
+                    <p class="section-text">
+                        Полный цикл работ: от проектирования до поддержки готового сайта.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">🎨</div>
+                        <h3 class="card-title">Дизайн и UX</h3>
+                        <p class="card-text">
+                            Продумываем структуру и визуальный стиль так, чтобы сайтом
+                            было удобно пользоваться.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">💻</div>
+                        <h3 class="card-title">Разработка</h3>
+                        <p class="card-text">
+                            Пишем чистый код и собираем быстрые адаптивные сайты
+                            под любые устройства.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">🛒</div>
+                        <h3 class="card-title">Интернет-магазины</h3>
+                        <p class="card-text">
+                            Создаём каталоги, корзины и приём оплаты — всё для
+                            продаж в интернете.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon" aria-hidden="true">📈</div>
+                        <h3 class="card-title">Продвижение</h3>
+                        <p class="card-text">
+                            Настраиваем SEO и аналитику, чтобы сайт находили
+                            и им пользовались.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Портфолио ===== -->
+        <section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-kicker">Портфолио</p>
+                    <h2 id="portfolio-title" class="section-title">Наши работы</h2>
+                    <p class="section-text">
+                        Несколько проектов, которыми мы особенно гордимся.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="work-card">
+                        <div class="work-cover work-cover--1" aria-hidden="true"></div>
+                        <div class="work-body">
+                            <h3 class="card-title">Интернет-магазин мебели</h3>
+                            <p class="card-text">Каталог на 2000 товаров и онлайн-оплата.</p>
+                            <span class="tag">E-commerce</span>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-cover work-cover--2" aria-hidden="true"></div>
+                        <div class="work-body">
+                            <h3 class="card-title">Сайт стоматологии</h3>
+                            <p class="card-text">Запись онлайн и рост заявок в 3 раза.</p>
+                            <span class="tag">Медицина</span>
+                        </div>
+                    </article>
+
+                    <article class="work-card">
+                        <div class="work-cover work-cover--3" aria-hidden="true"></div>
+                        <div class="work-body">
+                            <h3 class="card-title">Лендинг для SaaS</h3>
+                            <p class="card-text">Конверсия лендинга выросла до 12%.</p>
+                            <span class="tag">IT</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Процесс работы (таймлайн) ===== -->
+        <section class="section advantages" id="advantages" aria-labelledby="advantages-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-kicker">Процесс работы</p>
+                    <h2 id="advantages-title" class="section-title">Как мы работаем</h2>
+                    <p class="section-text">
+                        Понятный путь от заявки до запуска — вы видите каждый этап.
+                    </p>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-step">
+                        <span class="timeline-marker">01</span>
+                        <h3 class="timeline-title">Заявка</h3>
+                        <p class="timeline-text">Обсуждаем задачу и цели проекта.</p>
+                    </li>
+                    <li class="timeline-step">
+                        <span class="timeline-marker">02</span>
+                        <h3 class="timeline-title">Прототип</h3>
+                        <p class="timeline-text">Проектируем структуру и логику страниц.</p>
+                    </li>
+                    <li class="timeline-step">
+                        <span class="timeline-marker">03</span>
+                        <h3 class="timeline-title">Дизайн</h3>
+                        <p class="timeline-text">Отрисовываем визуальный стиль интерфейса.</p>
+                    </li>
+                    <li class="timeline-step">
+                        <span class="timeline-marker">04</span>
+                        <h3 class="timeline-title">Разработка</h3>
+                        <p class="timeline-text">Верстаем и программируем сайт.</p>
+                    </li>
+                    <li class="timeline-step">
+                        <span class="timeline-marker">05</span>
+                        <h3 class="timeline-title">Запуск</h3>
+                        <p class="timeline-text">Тестируем, публикуем и сопровождаем.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===== Отзывы ===== -->
+        <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="section-head">
+                    <p class="section-kicker">Отзывы</p>
+                    <h2 id="testimonials-title" class="section-title">Что говорят клиенты</h2>
+                </div>
+
+                <div class="cards-grid">
+                    <figure class="card testimonial">
+                        <span class="demo-badge">Демонстрационный пример</span>
+                        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+                        <blockquote class="card-text">
+                            «Сайт сделали быстро, а заявки пошли уже в первую неделю.»
+                        </blockquote>
+                        <figcaption class="testimonial-author">
+                            <span class="avatar" aria-hidden="true">АС</span>
+                            <span class="author-info">
+                                <span class="author-name">Анна Смирнова</span>
+                                <span class="author-role">Стоматология «Улыбка»</span>
+                            </span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="card testimonial">
+                        <span class="demo-badge">Демонстрационный пример</span>
+                        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+                        <blockquote class="card-text">
+                            «Понятная коммуникация и аккуратный дизайн — рекомендую.»
+                        </blockquote>
+                        <figcaption class="testimonial-author">
+                            <span class="avatar" aria-hidden="true">ИП</span>
+                            <span class="author-info">
+                                <span class="author-name">Игорь Петров</span>
+                                <span class="author-role">Мебельный магазин</span>
+                            </span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="card testimonial">
+                        <span class="demo-badge">Демонстрационный пример</span>
+                        <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+                        <blockquote class="card-text">
+                            «Лендинг превзошёл ожидания по конверсии. Спасибо команде.»
+                        </blockquote>
+                        <figcaption class="testimonial-author">
+                            <span class="avatar" aria-hidden="true">МК</span>
+                            <span class="author-info">
+                                <span class="author-name">Мария Козлова</span>
+                                <span class="author-role">SaaS-сервис</span>
+                            </span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Контакты / призыв к действию ===== -->
+        <section class="section cta" id="contacts" aria-labelledby="contacts-title">
+            <div class="container">
+                <div class="cta-panel">
+                    <h2 id="contacts-title" class="cta-title">Обсудим ваш проект?</h2>
+                    <p class="cta-text">
+                        Оставьте заявку — ответим в течение рабочего дня и предложим решение.
+                    </p>
+                    <div class="cta-actions">
+                        <a href="mailto:hello@webstudio.ru" class="btn btn-primary">Написать нам</a>
+                        <a href="tel:+70000000000" class="btn btn-ghost">+7 (000) 000-00-00</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Футер ===== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#top" class="logo">WEB<span>STUDIO</span></a>
+                <p class="footer-text">Создаём сайты для вашего бизнеса.</p>
+
+                <!-- Соцсети-заглушки: замените href на реальные ссылки -->
+                <ul class="socials">
+                    <li><a class="social-link" href="#" aria-label="Telegram">TG</a></li>
+                    <li><a class="social-link" href="#" aria-label="VK">VK</a></li>
+                    <li><a class="social-link" href="#" aria-label="GitHub">GH</a></li>
+                </ul>
+            </div>
+
+            <nav class="footer-nav" aria-label="Навигация в подвале">
+                <h3 class="footer-title">Разделы</h3>
+                <ul class="footer-list">
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#portfolio">Портфолио</a></li>
+                    <li><a href="#advantages">Процесс</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-contacts">
+                <h3 class="footer-title">Контакты</h3>
+                <ul class="footer-list">
+                    <li><a href="mailto:hello@webstudio.ru">hello@webstudio.ru</a></li>
+                    <li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 WEB STUDIO. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
